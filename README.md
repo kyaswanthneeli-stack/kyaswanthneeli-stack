@@ -8,6 +8,10 @@ I build **Python APIs and tools for evaluating and operating LLM workflows**. My
 
 **Available from India for international remote AI engineering and Python backend roles and paid contracts.**
 
+**Explore the code:** [RepoPilot · coding agents](https://github.com/kyaswanthneeli-stack/ai-engineering-lab/tree/main/repopilot) · [CodeAtlas · MCP](https://github.com/kyaswanthneeli-stack/codeatlas-mcp) · [AgentGate · tool security](https://github.com/kyaswanthneeli-stack/agentgate) · [RouteWise · LLM routing](https://github.com/kyaswanthneeli-stack/routewise)
+
+For recruiters and engineering teams: each project links to source code, implementation details and documented verification evidence.
+
 ---
 
 ## Flagship project · RepoPilot
