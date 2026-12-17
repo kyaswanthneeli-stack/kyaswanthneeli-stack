@@ -4,7 +4,7 @@
 
 I build **Python APIs and tools for evaluating and operating LLM workflows**. My public projects cover patch verification, tool-call approval, model routing, and source-code indexing.
 
-[**Explore my portfolio**](https://kyaswanthneeli-stack.github.io/) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/yaswanthneeli-kumar/) &nbsp; / &nbsp; [Email](mailto:kyaswanthneeli@gmail.com)
+[**Explore my portfolio**](https://yaswanth-portfolio-preview.vercel.app/) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/yaswanthneeli-kumar/) &nbsp; / &nbsp; [Email](mailto:kyaswanthneeli@gmail.com)
 
 **Available from India for international remote AI engineering and Python backend roles and paid contracts.**
 
@@ -91,4 +91,4 @@ The portfolio also includes architecture-level case studies of knowledge retriev
 
 For a technical interview, start with the [RepoPilot case study](https://kyaswanthneeli-stack.github.io/ai-engineering-lab/repopilot/recruiter-demo.html), then inspect the [code and release](https://github.com/kyaswanthneeli-stack/ai-engineering-lab/tree/main/repopilot). For API design, explore [AgentGate](https://kyaswanthneeli-stack.github.io/projects/agentgate-guide.html) or [RouteWise](https://kyaswanthneeli-stack.github.io/projects/routewise-guide.html). For retrieval and MCP, see [CodeAtlas](https://kyaswanthneeli-stack.github.io/projects/codeatlas-guide.html).
 
-[Portfolio](https://kyaswanthneeli-stack.github.io/) · [LinkedIn](https://www.linkedin.com/in/yaswanthneeli-kumar/) · [Contact](mailto:kyaswanthneeli@gmail.com)
+[Portfolio](https://yaswanth-portfolio-preview.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yaswanthneeli-kumar/) · [Contact](mailto:kyaswanthneeli@gmail.com)
